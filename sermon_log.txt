@@ -1,0 +1,1100 @@
+C:\Users\Huzau\PycharmProjects\AI_News_Digest\.venv\Lib\site-packages\fpdf\__init__.py:43: UserWarning: You have both PyFPDF & fpdf2 installed. Both packages cannot be installed at the same time as they share the same module namespace. To only keep fpdf2, run: pip uninstall --yes pypdf && pip install --upgrade fpdf2
+  warnings.warn(
+content-body not found. Using container as fallback.
+^CC:\Users\Huzau\PycharmProjects\AI_News_Digest\.venv\Lib\site-packages\fpdf\__init__.py:43: UserWarning: You have both PyFPDF & fpdf2 installed. Both packages cannot be installed at the same time as they share the same module namespace. To only keep fpdf2, run: pip uninstall --yes pypdf && pip install --upgrade fpdf2
+  warnings.warn(
+content-body not found. Using container as fallback.
+C:\Users\Huzau\PycharmProjects\AI_News_Digest\src\main.py:189: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=1 use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+  pdf.cell(
+
+===================================
+SUNDAY SERMON GENERATOR
+===================================
+Data următoarei duminici: 2026-12-20
+===================================
+
+Se descarcă lecturile...
+
+Searching readings for: 2026-12-20
+USCCB browser initialized.
+
+========== HTML DEBUG ==========
+<div class="container">
+ <div class="row">
+  <div class="p-wrap col-lg-10 offset-lg-1 col-xl-8 offset-xl-2 col-xxl-6 offset-xxl-3">
+   <div class="innerblock">
+    <header class="content-header">
+     <h3 class="name">
+      Reading 1
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/2samuel/7?1 ">
+       2 Samuel 7:1-5, 8b-12, 14a, 16
+      </a>
+     </p>
+    </header>
+    <p>
+     When King David was settled in his palace,
+     <br/>
+     and the LORD had given him rest from his enemies on every side,
+     <br/>
+     he said to Nathan the prophet,
+     <br/>
+     "Here I am living in a house of cedar,
+     <br/>
+     while the ark of God dwells in a tent!"
+     <br/>
+     Nathan answered the king,
+     <br/>
+     "Go, do whatever you have in mind,
+     <br/>
+     for the LORD is with you."
+     <br/>
+     But that night the LORD spoke to Nathan and said:
+     <br/>
+     "Go, tell my servant David, 'Thus says the LORD:
+     <br/>
+     Should you build me a house to dwell in?'
+     <br/>
+     <br/>
+     "It was I who took you from the pasture
+     <br/>
+     and from the care of the flock
+     <br/>
+     to be commander of my people Israel.
+     <br/>
+     I have been with you wherever you went,
+     <br/>
+     and I have destroyed all your enemies before you.
+     <br/>
+     And I will make you famous like the great ones of the earth.
+     <br/>
+     I will fix a place for my people Israel;
+     <br/>
+     I will plant them so that they may dwell in their place
+     <br/>
+     without further disturbance.
+     <br/>
+     Neither shall the wicked continue to afflict them as they did of old,
+     <br/>
+     since the time I first appointed judges over my people Israel.
+     <br/>
+     I will give you rest from all your enemies.
+     <br/>
+     The LORD also reveals to you
+     <br/>
+     that he will establish a house for you.
+     <br/>
+     And when your time comes and you rest with your ancestors,
+     <br/>
+     I will raise up your heir after you, sprung from your loins,
+     <br/>
+     and I will make his kingdom firm.
+     <br/>
+     I will be a father to him,
+     <br/>
+     and he shall be a son to me.
+     <br/>
+     Your house and your kingdom shall endure forever before me;
+     <br/>
+     your throne shall stand firm forever."
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Responsorial Psalm
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/psalms/89?2 ">
+       Psalm 89:2-3, 4-5, 27, 29
+      </a>
+     </p>
+    </header>
+    <p>
+     R. (2a)
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+     The promises of the LORD I will sing forever;
+     <br/>
+     through all generations my mouth shall proclaim your faithfulness.
+     <br/>
+     For you have said, "My kindness is established forever";
+     <br/>
+     in heaven you have confirmed your faithfulness.
+     <br/>
+     R.
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+     "I have made a covenant with my chosen one,
+     <br/>
+     I have sworn to David my servant:
+     <br/>
+     Forever will I confirm your posterity
+     <br/>
+     and establish your throne for all generations."
+     <br/>
+     R.
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+     "He shall say of me, 'You are my father,
+     <br/>
+     my God, the Rock, my savior.'
+     <br/>
+     Forever I will maintain my kindness toward him,
+     <br/>
+     and my covenant with him stands firm."
+     <br/>
+     R.
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Reading 2
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/romans/16?25 ">
+       Romans 16:25-27
+      </a>
+     </p>
+    </header>
+    <p>
+     Brothers and sisters:
+     <br/>
+     To him who can strengthen you,
+     <br/>
+     according to my gospel and the proclamation of Jesus Christ,
+     <br/>
+     according to the revelation of the mystery kept secret for long ages
+     <br/>
+     but now manifested through the prophetic writings and,
+     <br/>
+     according to the command of the eternal God,
+     <br/>
+     made known to all nations to bring about the obedience of faith,
+     <br/>
+     to the only wise God, through Jesus Christ
+     <br/>
+     be glory forever and ever. Amen.
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Alleluia
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/luke/1?38 ">
+       Luke 1:38
+      </a>
+     </p>
+    </header>
+    <p>
+     R.
+     <strong>
+      Alleluia, alleluia.
+     </strong>
+     <br/>
+     Behold, I am the handmaid of the Lord.
+     <br/>
+     May it be done to me according to your word.
+     <br/>
+     R.
+     <strong>
+      Alleluia, alleluia.
+     </strong>
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Gospel
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/luke/1?26 ">
+       Luke 1:26-38
+      </a>
+     </p>
+    </header>
+    <p>
+     The angel Gabriel was sent from God
+     <br/>
+     to a town of Galilee called Nazareth,
+     <br/>
+     to a virgin betrothed to a man named Joseph,
+     <br/>
+     of the house of David,
+     <br/>
+     and the virgin's name was Mary.
+     <br/>
+     And coming to her, he said,
+     <br/>
+     "Hail, full of grace! The Lord is with you."
+     <br/>
+     But she was greatly troubled at what was said
+     <br/>
+     and pondered what sort of greeting this might be.
+     <br/>
+     Then the angel said to her,
+     <br/>
+     "Do not be afraid, Mary,
+     <br/>
+     for you have found favor with God.
+     <br/>
+     <br/>
+     "Behold, you will conceive in your womb and bear a son,
+     <br/>
+     and you shall name him Jesus.
+     <br/>
+     He will be great and will be called Son of the Most High,
+     <br/>
+     and the Lord God will give him the throne of David his father,
+     <br/>
+     and he will rule over the house of Jacob forever,
+     <br/>
+     and of his kingdom there will be no end."
+     <br/>
+     But Mary said to the angel,
+     <br/>
+     "How can this be,
+     <br/>
+     since I have no relations with a man?"
+     <br/>
+     And the angel said to her in reply,
+     <br/>
+     "The Holy Spirit will come upon you,
+     <br/>
+     and the power of the Most High will overshadow you.
+     <br/>
+     Therefore the child to be born
+     <br/>
+     will be called holy, the Son of God.
+     <br/>
+     And behold, Elizabeth, your relative,
+     <br/>
+     has also conceived a son in her old age,
+     <br/>
+     and this is the sixth month for her who was called barren;
+     <br/>
+     for nothing will be impossible for God."
+     <br/>
+     Mary said, "Behold, I am the handmaid of the Lord.
+     <br/>
+     May it be done to me according to your word."
+     <br/>
+     Then the angel departed from her.
+     <br/>
+    </p>
+   </div>
+  </div>
+ </div>
+</div>
+
+================================
+
+Mass successfully retrieved:
+Readings successfully extracted.
+Result length: 4708
+
+Textul lecturilor:
+Fourth Sunday of Advent
+December 20, 2026
+https://bible.usccb.org/bible/readings/122026.cfm
+
+First Reading: 2 Samuel 7:1-5, 8b-12, 14a, 16
+A reading from the Second Book of Samuel
+
+When King David was settled in his palace, and the LORD had given him rest from his enemies on every side, he said to Nathan the prophet, "Here I am living in a house of cedar, while the ark of God dwells in a tent!" Nathan answered the king, "Go, do whatever you have in mind, for the LORD is with you." But that night the LORD spoke to Nathan and said: "Go, tell my servant David, 'Thus says the LORD: Should you build me a house to dwell in?' "It was I who took you from the pasture and from the care of the flock to be commander of my people Israel. I have been with you wherever you went, and I have destroyed all your enemies before you. And I will make you famous like the great ones of the earth. I will fix a place for my people Israel; I will plant them so that they may dwell in their place without further disturbance. Neither shall the wicked continue to afflict them as they did of old, since the time I first appointed judges over my people Israel. I will give you rest from all your enemies. The LORD also reveals to you that he will establish a house for you. And when your time comes and you rest with your ancestors, I will raise up your heir after you, sprung from your loins, and I will make his kingdom firm. I will be a father to him, and he shall be a son to me. Your house and your kingdom shall endure forever before me; your throne shall stand firm forever."
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Psalms 89:2-3, 4-5, 27, 29
+A reading from the Book of Psalms
+
+R. (2a) For ever I will sing the goodness of the Lord. The promises of the LORD I will sing forever; through all generations my mouth shall proclaim your faithfulness. For you have said, "My kindness is established forever"; in heaven you have confirmed your faithfulness. R. For ever I will sing the goodness of the Lord. "I have made a covenant with my chosen one, I have sworn to David my servant: Forever will I confirm your posterity and establish your throne for all generations." R. For ever I will sing the goodness of the Lord. "He shall say of me, 'You are my father, my God, the Rock, my savior.' Forever I will maintain my kindness toward him, and my covenant with him stands firm." R. For ever I will sing the goodness of the Lord.
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Romans 16:25-27
+A reading from the Letter of Saint Paul to the Romans
+
+Brothers and sisters: To him who can strengthen you, according to my gospel and the proclamation of Jesus Christ, according to the revelation of the mystery kept secret for long ages but now manifested through the prophetic writings and, according to the command of the eternal God, made known to all nations to bring about the obedience of faith, to the only wise God, through Jesus Christ be glory forever and ever. Amen.
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Luke 1:38
+A reading from the holy Gospel according to Luke
+
+R. Alleluia, alleluia. Behold, I am the handmaid of the Lord. May it be done to me according to your word. R. Alleluia, alleluia.
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Luke 1:26-38
+A reading from the holy Gospel according to Luke
+
+The angel Gabriel was sent from God to a town of Galilee called Nazareth, to a virgin betrothed to a man named Joseph, of the house of David, and the virgin's name was Mary. And coming to her, he said, "Hail, full of grace! The Lord is with you." But she was greatly troubled at what was said and pondered what sort of greeting this might be. Then the angel said to her, "Do not be afraid, Mary, for you have found favor with God. "Behold, you will conceive in your womb and bear a son, and you shall name him Jesus. He will be great and will be called Son of the Most High, and the Lord God will give him the throne of David his father, and he will rule over the house of Jacob forever, and of his kingdom there will be no end." But Mary said to the angel, "How can this be, since I have no relations with a man?" And the angel said to her in reply, "The Holy Spirit will come upon you, and the power of the Most High will overshadow you. Therefore the child to be born will be called holy, the Son of God. And behold, Elizabeth, your relative, has also conceived a son in her old age, and this is the sixth month for her who was called barren; for nothing will be impossible for God." Mary said, "Behold, I am the handmaid of the Lord. May it be done to me according to your word." Then the angel departed from her.
+
+The word of the Lord.
+Thanks be to God.
+
+Se generează predica...
+Sending prompt to Gemini...
+
+===================================
+PREDICA GENERATĂ
+===================================
+
+PDF creat: C:\Users\Huzau\PycharmProjects\AI_News_Digest\src\predici\predica_20_12_2026.pdf
+**UN LOC PENTRU DUMNEZEU: DE LA PALATE DE CEDRU LA INIMI PRIMITOARE**
+
+Iubiți credincioși, dragi frați și surori în Cristos,
+
+Ne aflăm în pragul marii sărbători a Nașterii Domnului. Mai sunt doar câteva zile, iar atmosfera de așteptare a Adventului a ajuns la apogeu. Dacă privim în jurul nostru, vedem orașe luminate, case decorate și o agitație continuă pentru pregătirile exterioare. Însă, astăzi, Cuvântul lui Dumnezeu ne oprește pentru o clipă din această alergare și ne invită la o reflecție profundă asupra unui singur gând: *Unde locuiește Dumnezeu?* Sau, mai precis: *Unde Îi permitem noi să locuiască?*
+
+Lecturile liturgice din această a patra duminică de Advent ne prezintă un contrast fascinant între dorința omului de a-I construi lui Dumnezeu un loc și dorința lui Dumnezeu de a-Și face El Însuși loc în viața omului.
+
+În prima lectură, îl întâlnim pe regele David. El a ajuns la apogeul puterii sale. Are pace, are un palat somptuos din lemn de cedru și, dintr-o intenție nobilă, se simte vinovat. Se uită la Chivotul Legământului – simbolul prezenței lui Dumnezeu – care stătea încă într-un cort, și îi spune profetului Natan: „Iată, eu locuiesc într-o casă de cedru, iar chivotul lui Dumnezeu locuiește sub cort!” David vrea să construiască un Templu, un monument de piatră, ceva grandios care să-L onoreze pe Dumnezeu.
+
+Răspunsul lui Dumnezeu, însă, răstoarnă logica umană. Prin Natan, Domnul îi transmite: „Oare tu îmi vei zidi mie casă...? Domnul îți vestește că El îți va zidi ție o casă.” Este un joc de cuvinte divin. David se gândește la o clădire, dar Dumnezeu se gândește la o familie, la o descendență, la un „tron” care va dăinui pe veci. Dumnezeu îi amintește lui David că nu omul Îl „adăpostește” pe Creator, ci Creatorul este cel care îi oferă omului stabilitate și viitor.
+
+Sărim peste secole și ajungem la momentul Evangheliei de astăzi, relatată de Sfântul Luca. Aici vedem împlinirea promisiunii făcute lui David. Dar cât de diferită este scena! Nu suntem într-un palat regal din Ierusalim, ci într-un sat obscur din Galileea, numit Nazaret. Nu avem în față un rege puternic, ci o tânără fecioară, pe nume Maria.
+
+Arhanghelul Gavril intră la ea și îi adresează acea salutare care a schimbat istoria: „Bucură-te, o, tu, cea plină de har, Domnul este cu tine!” În acel moment, planul lui Dumnezeu de a-Și construi o „casă” pe pământ atinge punctul culminant. Dumnezeu nu mai cere un templu de piatră sau de lemn de cedru. El cere un templu viu. El cere inima, trupul și voința unei ființe umane. 
+
+Maria este tulburată, nu pentru că se îndoiește, ci pentru că încearcă să înțeleagă măreția misterului. „Cum va fi aceasta?” întreabă ea. Răspunsul îngerului ne trimite direct la prima lectură: „Duhul Sfânt se va coborî peste tine... iar cel care se va naște va fi numit Fiul lui Dumnezeu... Domnul Dumnezeu îi va da tronul tatălui său, David”. Promisiunea făcută lui David se realizează acum în pântecele Mariei. Ea devine adevăratul Chivot al Legământului, adevăratul Templu în care Dumnezeu a ales să locuiască printre noi.
+
+Iubiți credincioși, ce ne spune nouă acest dialog dintre cer și pământ, astăzi, în decembrie 2026?
+
+În primul rând, ne învață că Dumnezeu nu se lasă niciodată închis în proiectele noastre, oricât de bine intenționate ar fi ele. De multe ori, și noi suntem ca David. Încercăm să-L „gestionăm” pe Dumnezeu prin ritualuri exterioare, prin bifarea unor obligații sau prin construirea unor fațade de „oameni cumsecade”. Ne spunem: „Doamne, Ți-am dat această oră la Liturghie, Ți-am dat această rugăciune, acum lasă-mă să-mi trăiesc viața în palatul meu de cedru, după regulile mele.” 
+
+Dar Dumnezeu ne răspunde așa cum i-a răspuns lui David: „Nu am nevoie de clădirile tale, am nevoie de tine. Eu vreau să-ți construiesc viața, nu tu să-Mi construiești Mie un colț în agenda ta.” Maria a înțeles acest lucru perfect. Răspunsul ei, „Iată slujitoarea Domnului, fie mie după cuvântul tău”, nu este doar o acceptare pasivă. Este o disponibilitate totală. Ea nu Îi oferă lui Dumnezeu o cameră în casa ei; ea Îi oferă întreaga ei existență.
+
+Actualizarea acestui mesaj în viața noastră de zi cu zi este extrem de concretă. 
+În familie, a-L primi pe Dumnezeu înseamnă a face loc răbdării și iertării atunci când suntem obosiți. Înseamnă a nu mai ridica „ziduri” de tăcere sau de mândrie între soți sau între părinți și copii. 
+La locul de muncă, a lăsa „puterea Celui Preaînalt să ne umbrească” înseamnă a lucra cu integritate, chiar și atunci când nimeni nu ne vede, pentru că știm că suntem purtători ai prezenței Sale.
+În momentele de încercare, de boală sau de singurătate, suntem chemați să avem încrederea Mariei. Sfântul Paul ne spune în a doua lectură că Dumnezeu ne poate întări conform „revelației misterului ținut ascuns timp de veacuri”. Chiar și atunci când nu înțelegem „cum va fi aceasta”, suntem invitați să credem că la Dumnezeu nimic nu este imposibil.
+
+Permiteți-mi să vă împărtășesc o scurtă povestioară care ilustrează acest adevăr. Se spune că un om bogat a vrut să construiască cea mai frumoasă catedrală din lume pentru a-L onora pe Dumnezeu. A angajat cei mai buni arhitecți, a adus aur, marmură și vitralii scumpe. Când a fost gata, s-a rugat: „Doamne, vino și locuiește aici!” Dar, în inima lui, a simțit un gol. Într-o noapte, a avut un vis în care Dumnezeu îi spunea: „Catedrala ta este superbă, dar are o singură problemă: este mereu încuiată pe dinăuntru. Ai pus atâta preț pe pietre, încât ai uitat să lași ușa inimii tale deschisă pentru cerșetorul care îngheață la intrare sau pentru vecinul tău pe care nu l-ai iertat niciodată.” Omul s-a trezit și a înțeles că Dumnezeu nu caută aurul de pe pereți, ci căldura dintr-un suflet care spune „Da” iubirii.
+
+Maria nu a avut aur, nici palate. A avut doar un suflet curat și o voință aliniată cu voința Tatălui. Ea a fost „plină de har” nu pentru că era scutită de greutățile vieții, ci pentru că Dumnezeu era cu ea în fiecare clipă.
+
+Dragi frați și surori, îndemnul meu spiritual pentru săptămâna care urmează este acesta: Să căutăm momente de tăcere. În mijlocul agitației ultimelor cumpărături și pregătiri pentru masa de Crăciun, găsiți zece minute în fiecare zi în care să stați în liniște în fața icoanei Bunei Vestiri sau a ieslei. Spuneți pur și simplu: „Doamne, iată slujitorul Tău, iată slujitoarea Ta. Fă în inima mea un loc unde să Te poți naște.”
+
+Vă propun și un exercițiu concret de caritate: identificați o persoană cu care nu ați vorbit de mult timp din cauza unei supărări sau a unei neglijențe. Spuneți un „da” împăcării. Aceea va fi „casa de cedru” pe care I-o veți oferi lui Dumnezeu în acest an. Cristos nu vrea să Se nască doar în ieslea de la Betleem, ci vrea să Se nască în gesturile noastre de bunătate.
+
+În concluzie, să ne amintim că misterul Crăciunului nu este despre ceea ce facem noi pentru Dumnezeu, ci despre ceea ce a făcut Dumnezeu pentru noi. El a coborât din ceruri pentru a face din inima noastră locuința Sa permanentă. 
+
+Fie ca Sfânta Fecioară Maria să ne învețe arta primirii. Să ne ajute să transformăm casele noastre în locuri de lumină și sufletele noastre în tronuri vii pentru Pruncul ce va veni. 
+
+Nu vă temeți! Chiar dacă vă simțiți mici, neînsemnați sau nepregătiți, amintiți-vă cuvintele îngerului: „Ai aflat har la Dumnezeu”. Aceasta este marea veste a Adventului. Dumnezeu te iubește, Dumnezeu te alege, Dumnezeu vrea să locuiască în tine.
+
+Lăsați ca acest gând să fie lumina care vă călăuzește pașii spre noaptea sfântă. „Iată slujitoarea Domnului, fie mie după cuvântul tău!” Amin.
+Email trimis cu succes!
+
+Predica a fost trimisa cu succes!
+C:\Users\Huzau\PycharmProjects\AI_News_Digest\.venv\Lib\site-packages\fpdf\__init__.py:43: UserWarning: You have both PyFPDF & fpdf2 installed. Both packages cannot be installed at the same time as they share the same module namespace. To only keep fpdf2, run: pip uninstall --yes pypdf && pip install --upgrade fpdf2
+  warnings.warn(
+C:\Users\Huzau\PycharmProjects\AI_News_Digest\.venv\Lib\site-packages\fpdf\__init__.py:43: UserWarning: You have both PyFPDF & fpdf2 installed. Both packages cannot be installed at the same time as they share the same module namespace. To only keep fpdf2, run: pip uninstall --yes pypdf && pip install --upgrade fpdf2
+  warnings.warn(
+content-body not found. Using container as fallback.
+
+===================================
+SUNDAY SERMON GENERATOR
+===================================
+Data următoarei duminici: 2026-12-20
+===================================
+
+Se descarcă lecturile...
+
+Searching readings for: 2026-12-20
+USCCB browser initialized.
+
+========== HTML DEBUG ==========
+<div class="container">
+ <div class="row">
+  <div class="p-wrap col-lg-10 offset-lg-1 col-xl-8 offset-xl-2 col-xxl-6 offset-xxl-3">
+   <div class="innerblock">
+    <header class="content-header">
+     <h3 class="name">
+      Reading 1
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/2samuel/7?1 ">
+       2 Samuel 7:1-5, 8b-12, 14a, 16
+      </a>
+     </p>
+    </header>
+    <p>
+     When King David was settled in his palace,
+     <br/>
+     and the LORD had given him rest from his enemies on every side,
+     <br/>
+     he said to Nathan the prophet,
+     <br/>
+     "Here I am living in a house of cedar,
+     <br/>
+     while the ark of God dwells in a tent!"
+     <br/>
+     Nathan answered the king,
+     <br/>
+     "Go, do whatever you have in mind,
+     <br/>
+     for the LORD is with you."
+     <br/>
+     But that night the LORD spoke to Nathan and said:
+     <br/>
+     "Go, tell my servant David, 'Thus says the LORD:
+     <br/>
+     Should you build me a house to dwell in?'
+     <br/>
+     <br/>
+     "It was I who took you from the pasture
+     <br/>
+     and from the care of the flock
+     <br/>
+     to be commander of my people Israel.
+     <br/>
+     I have been with you wherever you went,
+     <br/>
+     and I have destroyed all your enemies before you.
+     <br/>
+     And I will make you famous like the great ones of the earth.
+     <br/>
+     I will fix a place for my people Israel;
+     <br/>
+     I will plant them so that they may dwell in their place
+     <br/>
+     without further disturbance.
+     <br/>
+     Neither shall the wicked continue to afflict them as they did of old,
+     <br/>
+     since the time I first appointed judges over my people Israel.
+     <br/>
+     I will give you rest from all your enemies.
+     <br/>
+     The LORD also reveals to you
+     <br/>
+     that he will establish a house for you.
+     <br/>
+     And when your time comes and you rest with your ancestors,
+     <br/>
+     I will raise up your heir after you, sprung from your loins,
+     <br/>
+     and I will make his kingdom firm.
+     <br/>
+     I will be a father to him,
+     <br/>
+     and he shall be a son to me.
+     <br/>
+     Your house and your kingdom shall endure forever before me;
+     <br/>
+     your throne shall stand firm forever."
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Responsorial Psalm
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/psalms/89?2 ">
+       Psalm 89:2-3, 4-5, 27, 29
+      </a>
+     </p>
+    </header>
+    <p>
+     R. (2a)
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+     The promises of the LORD I will sing forever;
+     <br/>
+     through all generations my mouth shall proclaim your faithfulness.
+     <br/>
+     For you have said, "My kindness is established forever";
+     <br/>
+     in heaven you have confirmed your faithfulness.
+     <br/>
+     R.
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+     "I have made a covenant with my chosen one,
+     <br/>
+     I have sworn to David my servant:
+     <br/>
+     Forever will I confirm your posterity
+     <br/>
+     and establish your throne for all generations."
+     <br/>
+     R.
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+     "He shall say of me, 'You are my father,
+     <br/>
+     my God, the Rock, my savior.'
+     <br/>
+     Forever I will maintain my kindness toward him,
+     <br/>
+     and my covenant with him stands firm."
+     <br/>
+     R.
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Reading 2
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/romans/16?25 ">
+       Romans 16:25-27
+      </a>
+     </p>
+    </header>
+    <p>
+     Brothers and sisters:
+     <br/>
+     To him who can strengthen you,
+     <br/>
+     according to my gospel and the proclamation of Jesus Christ,
+     <br/>
+     according to the revelation of the mystery kept secret for long ages
+     <br/>
+     but now manifested through the prophetic writings and,
+     <br/>
+     according to the command of the eternal God,
+     <br/>
+     made known to all nations to bring about the obedience of faith,
+     <br/>
+     to the only wise God, through Jesus Christ
+     <br/>
+     be glory forever and ever. Amen.
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Alleluia
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/luke/1?38 ">
+       Luke 1:38
+      </a>
+     </p>
+    </header>
+    <p>
+     R.
+     <strong>
+      Alleluia, alleluia.
+     </strong>
+     <br/>
+     Behold, I am the handmaid of the Lord.
+     <br/>
+     May it be done to me according to your word.
+     <br/>
+     R.
+     <strong>
+      Alleluia, alleluia.
+     </strong>
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Gospel
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/luke/1?26 ">
+       Luke 1:26-38
+      </a>
+     </p>
+    </header>
+    <p>
+     The angel Gabriel was sent from God
+     <br/>
+     to a town of Galilee called Nazareth,
+     <br/>
+     to a virgin betrothed to a man named Joseph,
+     <br/>
+     of the house of David,
+     <br/>
+     and the virgin's name was Mary.
+     <br/>
+     And coming to her, he said,
+     <br/>
+     "Hail, full of grace! The Lord is with you."
+     <br/>
+     But she was greatly troubled at what was said
+     <br/>
+     and pondered what sort of greeting this might be.
+     <br/>
+     Then the angel said to her,
+     <br/>
+     "Do not be afraid, Mary,
+     <br/>
+     for you have found favor with God.
+     <br/>
+     <br/>
+     "Behold, you will conceive in your womb and bear a son,
+     <br/>
+     and you shall name him Jesus.
+     <br/>
+     He will be great and will be called Son of the Most High,
+     <br/>
+     and the Lord God will give him the throne of David his father,
+     <br/>
+     and he will rule over the house of Jacob forever,
+     <br/>
+     and of his kingdom there will be no end."
+     <br/>
+     But Mary said to the angel,
+     <br/>
+     "How can this be,
+     <br/>
+     since I have no relations with a man?"
+     <br/>
+     And the angel said to her in reply,
+     <br/>
+     "The Holy Spirit will come upon you,
+     <br/>
+     and the power of the Most High will overshadow you.
+     <br/>
+     Therefore the child to be born
+     <br/>
+     will be called holy, the Son of God.
+     <br/>
+     And behold, Elizabeth, your relative,
+     <br/>
+     has also conceived a son in her old age,
+     <br/>
+     and this is the sixth month for her who was called barren;
+     <br/>
+     for nothing will be impossible for God."
+     <br/>
+     Mary said, "Behold, I am the handmaid of the Lord.
+     <br/>
+     May it be done to me according to your word."
+     <br/>
+     Then the angel departed from her.
+     <br/>
+    </p>
+   </div>
+  </div>
+ </div>
+</div>
+
+================================
+
+Mass successfully retrieved:
+Readings successfully extracted.
+Result length: 4708
+
+Textul lecturilor:
+Fourth Sunday of Advent
+December 20, 2026
+https://bible.usccb.org/bible/readings/122026.cfm
+
+First Reading: 2 Samuel 7:1-5, 8b-12, 14a, 16
+A reading from the Second Book of Samuel
+
+When King David was settled in his palace, and the LORD had given him rest from his enemies on every side, he said to Nathan the prophet, "Here I am living in a house of cedar, while the ark of God dwells in a tent!" Nathan answered the king, "Go, do whatever you have in mind, for the LORD is with you." But that night the LORD spoke to Nathan and said: "Go, tell my servant David, 'Thus says the LORD: Should you build me a house to dwell in?' "It was I who took you from the pasture and from the care of the flock to be commander of my people Israel. I have been with you wherever you went, and I have destroyed all your enemies before you. And I will make you famous like the great ones of the earth. I will fix a place for my people Israel; I will plant them so that they may dwell in their place without further disturbance. Neither shall the wicked continue to afflict them as they did of old, since the time I first appointed judges over my people Israel. I will give you rest from all your enemies. The LORD also reveals to you that he will establish a house for you. And when your time comes and you rest with your ancestors, I will raise up your heir after you, sprung from your loins, and I will make his kingdom firm. I will be a father to him, and he shall be a son to me. Your house and your kingdom shall endure forever before me; your throne shall stand firm forever."
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Psalms 89:2-3, 4-5, 27, 29
+A reading from the Book of Psalms
+
+R. (2a) For ever I will sing the goodness of the Lord. The promises of the LORD I will sing forever; through all generations my mouth shall proclaim your faithfulness. For you have said, "My kindness is established forever"; in heaven you have confirmed your faithfulness. R. For ever I will sing the goodness of the Lord. "I have made a covenant with my chosen one, I have sworn to David my servant: Forever will I confirm your posterity and establish your throne for all generations." R. For ever I will sing the goodness of the Lord. "He shall say of me, 'You are my father, my God, the Rock, my savior.' Forever I will maintain my kindness toward him, and my covenant with him stands firm." R. For ever I will sing the goodness of the Lord.
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Romans 16:25-27
+A reading from the Letter of Saint Paul to the Romans
+
+Brothers and sisters: To him who can strengthen you, according to my gospel and the proclamation of Jesus Christ, according to the revelation of the mystery kept secret for long ages but now manifested through the prophetic writings and, according to the command of the eternal God, made known to all nations to bring about the obedience of faith, to the only wise God, through Jesus Christ be glory forever and ever. Amen.
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Luke 1:38
+A reading from the holy Gospel according to Luke
+
+R. Alleluia, alleluia. Behold, I am the handmaid of the Lord. May it be done to me according to your word. R. Alleluia, alleluia.
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Luke 1:26-38
+A reading from the holy Gospel according to Luke
+
+The angel Gabriel was sent from God to a town of Galilee called Nazareth, to a virgin betrothed to a man named Joseph, of the house of David, and the virgin's name was Mary. And coming to her, he said, "Hail, full of grace! The Lord is with you." But she was greatly troubled at what was said and pondered what sort of greeting this might be. Then the angel said to her, "Do not be afraid, Mary, for you have found favor with God. "Behold, you will conceive in your womb and bear a son, and you shall name him Jesus. He will be great and will be called Son of the Most High, and the Lord God will give him the throne of David his father, and he will rule over the house of Jacob forever, and of his kingdom there will be no end." But Mary said to the angel, "How can this be, since I have no relations with a man?" And the angel said to her in reply, "The Holy Spirit will come upon you, and the power of the Most High will overshadow you. Therefore the child to be born will be called holy, the Son of God. And behold, Elizabeth, your relative, has also conceived a son in her old age, and this is the sixth month for her who was called barren; for nothing will be impossible for God." Mary said, "Behold, I am the handmaid of the Lord. May it be done to me according to your word." Then the angel departed from her.
+
+The word of the Lord.
+Thanks be to God.
+
+Se generează predica...
+Sending prompt to Gemini...
+Eroare la generarea predicii: Error calling model 'gemini-3-flash-preview' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18h53m51.19022844s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '68031s'}]}}
+C:\Users\Huzau\PycharmProjects\AI_News_Digest\.venv\Lib\site-packages\fpdf\__init__.py:43: UserWarning: You have both PyFPDF & fpdf2 installed. Both packages cannot be installed at the same time as they share the same module namespace. To only keep fpdf2, run: pip uninstall --yes pypdf && pip install --upgrade fpdf2
+  warnings.warn(
+content-body not found. Using container as fallback.
+
+===================================
+SUNDAY SERMON GENERATOR
+===================================
+Data următoarei duminici: 2026-12-20
+===================================
+
+Se descarcă lecturile...
+
+Searching readings for: 2026-12-20
+USCCB browser initialized.
+
+========== HTML DEBUG ==========
+<div class="container">
+ <div class="row">
+  <div class="p-wrap col-lg-10 offset-lg-1 col-xl-8 offset-xl-2 col-xxl-6 offset-xxl-3">
+   <div class="innerblock">
+    <header class="content-header">
+     <h3 class="name">
+      Reading 1
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/2samuel/7?1 ">
+       2 Samuel 7:1-5, 8b-12, 14a, 16
+      </a>
+     </p>
+    </header>
+    <p>
+     When King David was settled in his palace,
+     <br/>
+     and the LORD had given him rest from his enemies on every side,
+     <br/>
+     he said to Nathan the prophet,
+     <br/>
+     "Here I am living in a house of cedar,
+     <br/>
+     while the ark of God dwells in a tent!"
+     <br/>
+     Nathan answered the king,
+     <br/>
+     "Go, do whatever you have in mind,
+     <br/>
+     for the LORD is with you."
+     <br/>
+     But that night the LORD spoke to Nathan and said:
+     <br/>
+     "Go, tell my servant David, 'Thus says the LORD:
+     <br/>
+     Should you build me a house to dwell in?'
+     <br/>
+     <br/>
+     "It was I who took you from the pasture
+     <br/>
+     and from the care of the flock
+     <br/>
+     to be commander of my people Israel.
+     <br/>
+     I have been with you wherever you went,
+     <br/>
+     and I have destroyed all your enemies before you.
+     <br/>
+     And I will make you famous like the great ones of the earth.
+     <br/>
+     I will fix a place for my people Israel;
+     <br/>
+     I will plant them so that they may dwell in their place
+     <br/>
+     without further disturbance.
+     <br/>
+     Neither shall the wicked continue to afflict them as they did of old,
+     <br/>
+     since the time I first appointed judges over my people Israel.
+     <br/>
+     I will give you rest from all your enemies.
+     <br/>
+     The LORD also reveals to you
+     <br/>
+     that he will establish a house for you.
+     <br/>
+     And when your time comes and you rest with your ancestors,
+     <br/>
+     I will raise up your heir after you, sprung from your loins,
+     <br/>
+     and I will make his kingdom firm.
+     <br/>
+     I will be a father to him,
+     <br/>
+     and he shall be a son to me.
+     <br/>
+     Your house and your kingdom shall endure forever before me;
+     <br/>
+     your throne shall stand firm forever."
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Responsorial Psalm
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/psalms/89?2 ">
+       Psalm 89:2-3, 4-5, 27, 29
+      </a>
+     </p>
+    </header>
+    <p>
+     R. (2a)
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+     The promises of the LORD I will sing forever;
+     <br/>
+     through all generations my mouth shall proclaim your faithfulness.
+     <br/>
+     For you have said, "My kindness is established forever";
+     <br/>
+     in heaven you have confirmed your faithfulness.
+     <br/>
+     R.
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+     "I have made a covenant with my chosen one,
+     <br/>
+     I have sworn to David my servant:
+     <br/>
+     Forever will I confirm your posterity
+     <br/>
+     and establish your throne for all generations."
+     <br/>
+     R.
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+     "He shall say of me, 'You are my father,
+     <br/>
+     my God, the Rock, my savior.'
+     <br/>
+     Forever I will maintain my kindness toward him,
+     <br/>
+     and my covenant with him stands firm."
+     <br/>
+     R.
+     <strong>
+      For ever I will sing the goodness of the Lord.
+     </strong>
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Reading 2
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/romans/16?25 ">
+       Romans 16:25-27
+      </a>
+     </p>
+    </header>
+    <p>
+     Brothers and sisters:
+     <br/>
+     To him who can strengthen you,
+     <br/>
+     according to my gospel and the proclamation of Jesus Christ,
+     <br/>
+     according to the revelation of the mystery kept secret for long ages
+     <br/>
+     but now manifested through the prophetic writings and,
+     <br/>
+     according to the command of the eternal God,
+     <br/>
+     made known to all nations to bring about the obedience of faith,
+     <br/>
+     to the only wise God, through Jesus Christ
+     <br/>
+     be glory forever and ever. Amen.
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Alleluia
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/luke/1?38 ">
+       Luke 1:38
+      </a>
+     </p>
+    </header>
+    <p>
+     R.
+     <strong>
+      Alleluia, alleluia.
+     </strong>
+     <br/>
+     Behold, I am the handmaid of the Lord.
+     <br/>
+     May it be done to me according to your word.
+     <br/>
+     R.
+     <strong>
+      Alleluia, alleluia.
+     </strong>
+     <br/>
+    </p>
+    <header class="content-header">
+     <h3 class="name">
+      Gospel
+     </h3>
+     <p class="address">
+      <a href="https://bible.usccb.org/bible/luke/1?26 ">
+       Luke 1:26-38
+      </a>
+     </p>
+    </header>
+    <p>
+     The angel Gabriel was sent from God
+     <br/>
+     to a town of Galilee called Nazareth,
+     <br/>
+     to a virgin betrothed to a man named Joseph,
+     <br/>
+     of the house of David,
+     <br/>
+     and the virgin's name was Mary.
+     <br/>
+     And coming to her, he said,
+     <br/>
+     "Hail, full of grace! The Lord is with you."
+     <br/>
+     But she was greatly troubled at what was said
+     <br/>
+     and pondered what sort of greeting this might be.
+     <br/>
+     Then the angel said to her,
+     <br/>
+     "Do not be afraid, Mary,
+     <br/>
+     for you have found favor with God.
+     <br/>
+     <br/>
+     "Behold, you will conceive in your womb and bear a son,
+     <br/>
+     and you shall name him Jesus.
+     <br/>
+     He will be great and will be called Son of the Most High,
+     <br/>
+     and the Lord God will give him the throne of David his father,
+     <br/>
+     and he will rule over the house of Jacob forever,
+     <br/>
+     and of his kingdom there will be no end."
+     <br/>
+     But Mary said to the angel,
+     <br/>
+     "How can this be,
+     <br/>
+     since I have no relations with a man?"
+     <br/>
+     And the angel said to her in reply,
+     <br/>
+     "The Holy Spirit will come upon you,
+     <br/>
+     and the power of the Most High will overshadow you.
+     <br/>
+     Therefore the child to be born
+     <br/>
+     will be called holy, the Son of God.
+     <br/>
+     And behold, Elizabeth, your relative,
+     <br/>
+     has also conceived a son in her old age,
+     <br/>
+     and this is the sixth month for her who was called barren;
+     <br/>
+     for nothing will be impossible for God."
+     <br/>
+     Mary said, "Behold, I am the handmaid of the Lord.
+     <br/>
+     May it be done to me according to your word."
+     <br/>
+     Then the angel departed from her.
+     <br/>
+    </p>
+   </div>
+  </div>
+ </div>
+</div>
+
+================================
+
+Mass successfully retrieved:
+Readings successfully extracted.
+Result length: 4708
+
+Textul lecturilor:
+Fourth Sunday of Advent
+December 20, 2026
+https://bible.usccb.org/bible/readings/122026.cfm
+
+First Reading: 2 Samuel 7:1-5, 8b-12, 14a, 16
+A reading from the Second Book of Samuel
+
+When King David was settled in his palace, and the LORD had given him rest from his enemies on every side, he said to Nathan the prophet, "Here I am living in a house of cedar, while the ark of God dwells in a tent!" Nathan answered the king, "Go, do whatever you have in mind, for the LORD is with you." But that night the LORD spoke to Nathan and said: "Go, tell my servant David, 'Thus says the LORD: Should you build me a house to dwell in?' "It was I who took you from the pasture and from the care of the flock to be commander of my people Israel. I have been with you wherever you went, and I have destroyed all your enemies before you. And I will make you famous like the great ones of the earth. I will fix a place for my people Israel; I will plant them so that they may dwell in their place without further disturbance. Neither shall the wicked continue to afflict them as they did of old, since the time I first appointed judges over my people Israel. I will give you rest from all your enemies. The LORD also reveals to you that he will establish a house for you. And when your time comes and you rest with your ancestors, I will raise up your heir after you, sprung from your loins, and I will make his kingdom firm. I will be a father to him, and he shall be a son to me. Your house and your kingdom shall endure forever before me; your throne shall stand firm forever."
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Psalms 89:2-3, 4-5, 27, 29
+A reading from the Book of Psalms
+
+R. (2a) For ever I will sing the goodness of the Lord. The promises of the LORD I will sing forever; through all generations my mouth shall proclaim your faithfulness. For you have said, "My kindness is established forever"; in heaven you have confirmed your faithfulness. R. For ever I will sing the goodness of the Lord. "I have made a covenant with my chosen one, I have sworn to David my servant: Forever will I confirm your posterity and establish your throne for all generations." R. For ever I will sing the goodness of the Lord. "He shall say of me, 'You are my father, my God, the Rock, my savior.' Forever I will maintain my kindness toward him, and my covenant with him stands firm." R. For ever I will sing the goodness of the Lord.
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Romans 16:25-27
+A reading from the Letter of Saint Paul to the Romans
+
+Brothers and sisters: To him who can strengthen you, according to my gospel and the proclamation of Jesus Christ, according to the revelation of the mystery kept secret for long ages but now manifested through the prophetic writings and, according to the command of the eternal God, made known to all nations to bring about the obedience of faith, to the only wise God, through Jesus Christ be glory forever and ever. Amen.
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Luke 1:38
+A reading from the holy Gospel according to Luke
+
+R. Alleluia, alleluia. Behold, I am the handmaid of the Lord. May it be done to me according to your word. R. Alleluia, alleluia.
+
+The word of the Lord.
+Thanks be to God.
+
+First Reading: Luke 1:26-38
+A reading from the holy Gospel according to Luke
+
+The angel Gabriel was sent from God to a town of Galilee called Nazareth, to a virgin betrothed to a man named Joseph, of the house of David, and the virgin's name was Mary. And coming to her, he said, "Hail, full of grace! The Lord is with you." But she was greatly troubled at what was said and pondered what sort of greeting this might be. Then the angel said to her, "Do not be afraid, Mary, for you have found favor with God. "Behold, you will conceive in your womb and bear a son, and you shall name him Jesus. He will be great and will be called Son of the Most High, and the Lord God will give him the throne of David his father, and he will rule over the house of Jacob forever, and of his kingdom there will be no end." But Mary said to the angel, "How can this be, since I have no relations with a man?" And the angel said to her in reply, "The Holy Spirit will come upon you, and the power of the Most High will overshadow you. Therefore the child to be born will be called holy, the Son of God. And behold, Elizabeth, your relative, has also conceived a son in her old age, and this is the sixth month for her who was called barren; for nothing will be impossible for God." Mary said, "Behold, I am the handmaid of the Lord. May it be done to me according to your word." Then the angel departed from her.
+
+The word of the Lord.
+Thanks be to God.
+
+Se generează predica...
+Sending prompt to Gemini...
+Eroare la generarea predicii: Error calling model 'gemini-3-flash-preview' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 18h48m37.29731366s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '67717s'}]}}
